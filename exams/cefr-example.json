@@ -1,0 +1,71 @@
+[
+  {
+    "id": 0,
+    "level": "C2",
+    "prompt": "C2.1.md",
+    "solution": [
+      "B",
+      "C",
+      "A",
+      "D",
+      "B",
+      "A",
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "type": "question"
+  },
+  {
+    "id": 1,
+    "level": "C2",
+    "prompt": "C2.2.md",
+    "solution": [
+      "D",
+      "C",
+      "B",
+      "E",
+      "A",
+      "F"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "type": "cloze"
+  },
+  {
+    "id": 2,
+    "level": "C2",
+    "prompt": "C2.3.md",
+    "solution": [
+      "B",
+      "B",
+      "A",
+      "D",
+      "C",
+      "A",
+      "D",
+      "C"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "type": "map"
+  }
+
+ ]

@@ -1,0 +1,18 @@
+{"uid": "LFM2.5-1.2B-Thinking", "model": "LiquidAI/LFM2.5-1.2B-Thinking", "temperature": 0.05, "top_k": 50, "repetition_penalty": 1.05, "enable_thinking": true, "vllm_args": {"reasoning_parser": "lfm2.5"}}
+{"uid": "Qwen3.5-0.8B-Reasoning", "model": "Qwen/Qwen3.5-0.8B", "temperature": 1.0, "top_p": 0.95, "presence_penalty": 1.5, "top_k": 20, "enable_thinking": true, "vllm_args": {"reasoning_parser": "qwen3"}}
+{"uid": "Qwen3.5-2B-Reasoning", "model": "Qwen/Qwen3.5-2B", "temperature": 1.0, "top_p": 0.95, "presence_penalty": 1.5, "top_k": 20, "enable_thinking": true, "vllm_args": {"reasoning_parser": "qwen3"}}
+{"uid": "Qwen3.5-4B-Reasoning", "model": "Qwen/Qwen3.5-4B", "temperature": 1.0, "top_p": 0.95, "presence_penalty": 1.5, "top_k": 20, "enable_thinking": true, "vllm_args": {"reasoning_parser": "qwen3"}}
+{"uid": "Qwen3.5-9B-Reasoning", "model": "Qwen/Qwen3.5-9B", "temperature": 1.0, "top_p": 0.95, "presence_penalty": 1.5, "top_k": 20, "enable_thinking": true, "vllm_args": {"reasoning_parser": "qwen3"}}
+{"uid": "Qwen3.5-27B-Reasoning", "model": "Qwen/Qwen3.5-27B", "temperature": 1.0, "top_p": 0.95, "presence_penalty": 1.5, "top_k": 20, "enable_thinking": true, "vllm_args": {"reasoning_parser": "qwen3"}}
+{"uid": "Qwen3.5-35B-A3B-Reasoning", "model": "Qwen/Qwen3.5-35B-A3B", "temperature": 1.0, "top_p": 0.95, "presence_penalty": 1.5, "top_k": 20, "enable_thinking": true, "vllm_args": {"reasoning_parser": "qwen3"}}
+{"uid": "gemma-4-E2B-it-Reasoning", "model": "google/gemma-4-E2B-it", "temperature": 1.0, "top_p": 0.94, "top_k": 64, "enable_thinking": true, "vllm_args": {"reasoning_parser": "gemma4"}}
+{"uid": "gemma-4-E4B-it-Reasoning", "model": "google/gemma-4-E4B-it", "temperature": 1.0, "top_p": 0.94, "top_k": 64, "enable_thinking": true, "vllm_args": {"reasoning_parser": "gemma4"}}
+{"uid": "gemma-4-12B-it-Reasoning", "model": "google/gemma-4-12B-it", "temperature": 1.0, "top_p": 0.94, "top_k": 64, "enable_thinking": true, "vllm_args": {"reasoning_parser": "gemma4"}}
+{"uid": "gemma-4-31B-it-Reasoning", "model": "google/gemma-4-31B-it", "temperature": 1.0, "top_p": 0.94, "top_k": 64, "enable_thinking": true, "vllm_args": {"reasoning_parser": "gemma4"}}
+{"uid": "gemma-4-26B-A4B-it-Reasoning", "model": "google/gemma-4-26B-A4B-it", "temperature": 1.0, "top_p": 0.94, "top_k": 64, "enable_thinking": true, "vllm_args": {"reasoning_parser": "gemma4"}}
+{"uid": "Ministral-3-3B-Reasoning-2512", "model": "mistralai/Ministral-3-3B-Reasoning-2512", "vllm_args": {"tokenizer_mode": "mistral", "config_format": "mistral", "load_format": "mistral", "reasoning_parser": "mistral"}}
+{"uid": "Ministral-3-8B-Reasoning-2512", "model": "mistralai/Ministral-3-8B-Reasoning-2512", "vllm_args": {"tokenizer_mode": "mistral", "config_format": "mistral", "load_format": "mistral", "reasoning_parser": "mistral"}}
+{"uid": "Ministral-3-14B-Reasoning-2512", "model": "mistralai/Ministral-3-14B-Reasoning-2512", "vllm_args": {"tokenizer_mode": "mistral", "config_format": "mistral", "load_format": "mistral", "reasoning_parser": "mistral"}}
+{"uid": "granite-4.1-3b-Reasoning", "model": "ibm-granite/granite-4.1-3b", "enable_thinking": true, "vllm_args": {"reasoning_parser": "granite"}}
+{"uid": "granite-4.1-8b-Reasoning", "model": "ibm-granite/granite-4.1-8b", "enable_thinking": true, "vllm_args": {"reasoning_parser": "granite"}}
+{"uid": "granite-4.1-30b-Reasoning", "model": "ibm-granite/granite-4.1-30b", "enable_thinking": true, "vllm_args": {"reasoning_parser": "granite"}}

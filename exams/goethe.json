@@ -1,0 +1,468 @@
+[
+  {
+    "id": 0,
+    "level": "A2",
+    "prompt": "A2.1.md",
+    "solution": [
+      "C",
+      "C",
+      "C",
+      "A",
+      "A"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 1,
+    "level": "A2",
+    "prompt": "A2.2.md",
+    "solution": [
+      "C",
+      "B",
+      "C",
+      "B",
+      "A"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "question"
+  },
+  {
+    "id": 2,
+    "level": "A2",
+    "prompt": "A2.3.md",
+    "solution": [
+      "C",
+      "A",
+      "C",
+      "B",
+      "C"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 3,
+    "level": "A2",
+    "prompt": "A2.4.md",
+    "solution": [
+      "F",
+      "C",
+      "X",
+      "B",
+      "A"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "X"
+    ],
+    "type": "map"
+  },
+  {
+    "id": 4,
+    "level": "B1",
+    "prompt": "B1.1.md",
+    "solution": [
+      "A",
+      "A",
+      "B",
+      "B",
+      "A",
+      "B"
+    ],
+    "choices": [
+      "A",
+      "B"
+    ],
+    "type": "question"
+  },
+  {
+    "id": 5,
+    "level": "B1",
+    "prompt": "B1.2.md",
+    "solution": [
+      "B",
+      "A",
+      "C"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 6,
+    "level": "B1",
+    "prompt": "B1.3.md",
+    "solution": [
+      "B",
+      "B",
+      "C"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 7,
+    "level": "B1",
+    "prompt": "B1.4.md",
+    "solution": [
+      "D",
+      "0",
+      "F",
+      "B",
+      "A",
+      "C",
+      "H"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "0"
+    ],
+    "type": "map"
+  },
+  {
+    "id": 8,
+    "level": "B1",
+    "prompt": "B1.5.md",
+    "solution": [
+      "C",
+      "A",
+      "C",
+      "A"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 9,
+    "level": "B2",
+    "prompt": "B2.1.md",
+    "solution": [
+      "D",
+      "A",
+      "A",
+      "D",
+      "C",
+      "B",
+      "A",
+      "B",
+      "C"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "type": "map"
+  },
+  {
+    "id": 10,
+    "level": "B2",
+    "prompt": "B2.2.md",
+    "solution": [
+      "C",
+      "D",
+      "F",
+      "A",
+      "E",
+      "G"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "type": "cloze"
+  },
+  {
+    "id": 11,
+    "level": "B2",
+    "prompt": "B2.3.md",
+    "solution": [
+      "C",
+      "A",
+      "C",
+      "A",
+      "A",
+      "B"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 12,
+    "level": "B2",
+    "prompt": "B2.4.md",
+    "solution": [
+      "C",
+      "G",
+      "H",
+      "E",
+      "F",
+      "B"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "type": "map"
+  },
+  {
+    "id": 13,
+    "level": "B2",
+    "prompt": "B2.5.md",
+    "solution": [
+      "F",
+      "D",
+      "E"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "type": "map"
+  },
+  {
+    "id": 14,
+    "level": "C1",
+    "prompt": "C1.1.md",
+    "solution": [
+      "B",
+      "D",
+      "D",
+      "B",
+      "B",
+      "D",
+      "A",
+      "B"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "type": "cloze"
+  },
+  {
+    "id": 15,
+    "level": "C1",
+    "prompt": "C1.2.md",
+    "solution": [
+      "A",
+      "B",
+      "A",
+      "A",
+      "C",
+      "C",
+      "B"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "type": "complete"
+  },
+  {
+    "id": 16,
+    "level": "C1",
+    "prompt": "C1.3.md",
+    "solution": [
+      "E",
+      "I",
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "J"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "type": "cloze"
+  },
+  {
+    "id": 17,
+    "level": "C1",
+    "prompt": "C1.4.md",
+    "solution": [
+      "C",
+      "A",
+      "X",
+      "B",
+      "X",
+      "B",
+      "A"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "X"
+    ],
+    "type": "map"
+  },
+  {
+    "id": 18,
+    "level": "C2",
+    "prompt": "C2.1.md",
+    "solution": [
+      "A",
+      "C",
+      "B",
+      "A",
+      "D",
+      "A",
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "type": "question"
+  },
+  {
+    "id": 19,
+    "level": "C2",
+    "prompt": "C2.2.md",
+    "solution": [
+      "G",
+      "F",
+      "E",
+      "D",
+      "H",
+      "B"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "type": "cloze"
+  },
+  {
+    "id": 20,
+    "level": "C2",
+    "prompt": "C2.3.md",
+    "solution": [
+      "C",
+      "G",
+      "A",
+      "D",
+      "B",
+      "F"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "type": "cloze"
+  },
+  {
+    "id": 21,
+    "level": "C2",
+    "prompt": "C2.4.md",
+    "solution": [
+      "B",
+      "B",
+      "A",
+      "A",
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "type": "map"
+  }
+]

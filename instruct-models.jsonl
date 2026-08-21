@@ -1,0 +1,19 @@
+{"uid": "LFM2.5-350M", "model": "LiquidAI/LFM2.5-350M", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "LFM2.5-1.2B-Instruct", "model": "LiquidAI/LFM2.5-1.2B-Instruct", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Qwen3.5-0.8B-Instruct", "model": "Qwen/Qwen3.5-0.8B", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Qwen3.5-2B-Instruct", "model": "Qwen/Qwen3.5-2B", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Qwen3.5-4B-Instruct", "model": "Qwen/Qwen3.5-4B", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Qwen3.5-9B-Instruct", "model": "Qwen/Qwen3.5-9B", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Qwen3.5-27B-Instruct", "model": "Qwen/Qwen3.5-27B", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Qwen3.5-35B-A3B-Instruct", "model": "Qwen/Qwen3.5-35B-A3B", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "gemma-4-E2B-it-Instruct", "model": "google/gemma-4-E2B-it", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "gemma-4-E4B-it-Instruct", "model": "google/gemma-4-E4B-it", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "gemma-4-12B-it-Instruct", "model": "google/gemma-4-12B-it", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "gemma-4-31B-it-Instruct", "model": "google/gemma-4-31B-it", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "gemma-4-26B-A4B-it-Instruct", "model": "google/gemma-4-26B-A4B-it", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "Ministral-3-3B-Instruct-2512", "model": "mistralai/Ministral-3-3B-Instruct-2512", "temperature": 0.0, "top_k": 1, "enable_thinking": false, "vllm_args": {"tokenizer_mode": "mistral", "config_format": "mistral", "load_format": "mistral", "reasoning_parser": "mistral"}}
+{"uid": "Ministral-3-8B-Instruct-2512", "model": "mistralai/Ministral-3-8B-Instruct-2512", "temperature": 0.0, "top_k": 1, "enable_thinking": false, "vllm_args": {"tokenizer_mode": "mistral", "config_format": "mistral", "load_format": "mistral", "reasoning_parser": "mistral"}}
+{"uid": "Ministral-3-14B-Instruct-2512", "model": "mistralai/Ministral-3-14B-Instruct-2512", "temperature": 0.0, "top_k": 1, "enable_thinking": false, "vllm_args": {"tokenizer_mode": "mistral", "config_format": "mistral", "load_format": "mistral", "reasoning_parser": "mistral"}}
+{"uid": "granite-4.1-3b-Instruct", "model": "ibm-granite/granite-4.1-3b", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "granite-4.1-8b-Instruct", "model": "ibm-granite/granite-4.1-8b", "temperature": 0.0, "top_k": 1, "enable_thinking": false}
+{"uid": "granite-4.1-30b-Instruct", "model": "ibm-granite/granite-4.1-30b","temperature": 0.0, "top_k": 1, "enable_thinking": false}

@@ -1,0 +1,1 @@
+{"uid": "gemma-4-E4B-it-Reasoning", "model": "google/gemma-4-E4B-it", "temperature": 1.0, "top_p": 0.94, "top_k": 64, "enable_thinking": true, "vllm_args": {"reasoning_parser": "gemma4"}}
